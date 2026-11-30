@@ -133,9 +133,10 @@ The processed dataset and trained models are already included in the repository.
 
 ## Team Members
 
-- Suyog Dhakal
-- Sindhu Aryal
 - Pramesh Maharjan
+- Sindhu Aryal
+- Suyog Dhakal
+
 
 ## Dataset Reference
 
